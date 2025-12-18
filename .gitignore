@@ -1,0 +1,8 @@
+# Ignore large data files
+Thermo_rawdata/
+out/
+__pycache__/
+.venv/
+.DS_Store
+*.raw
+*.mzXML
